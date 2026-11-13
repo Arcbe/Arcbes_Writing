@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <office:document xmlns:css3t="http://www.w3.org/TR/css3-text/" xmlns:grddl="http://www.w3.org/2003/g/data-view#" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xforms="http://www.w3.org/2002/xforms" xmlns:dom="http://www.w3.org/2001/xml-events" xmlns:script="urn:oasis:names:tc:opendocument:xmlns:script:1.0" xmlns:form="urn:oasis:names:tc:opendocument:xmlns:form:1.0" xmlns:math="http://www.w3.org/1998/Math/MathML" xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0" xmlns:ooo="http://openoffice.org/2004/office" xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0" xmlns:config="urn:oasis:names:tc:opendocument:xmlns:config:1.0" xmlns:ooow="http://openoffice.org/2004/writer" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:drawooo="http://openoffice.org/2010/draw" xmlns:oooc="http://openoffice.org/2004/calc" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:calcext="urn:org:documentfoundation:names:experimental:calc:xmlns:calcext:1.0" xmlns:style="urn:oasis:names:tc:opendocument:xmlns:style:1.0" xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0" xmlns:of="urn:oasis:names:tc:opendocument:xmlns:of:1.2" xmlns:tableooo="http://openoffice.org/2009/table" xmlns:draw="urn:oasis:names:tc:opendocument:xmlns:drawing:1.0" xmlns:dr3d="urn:oasis:names:tc:opendocument:xmlns:dr3d:1.0" xmlns:rpt="http://openoffice.org/2005/report" xmlns:formx="urn:openoffice:names:experimental:ooxml-odf-interop:xmlns:form:1.0" xmlns:svg="urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0" xmlns:chart="urn:oasis:names:tc:opendocument:xmlns:chart:1.0" xmlns:officeooo="http://openoffice.org/2009/office" xmlns:table="urn:oasis:names:tc:opendocument:xmlns:table:1.0" xmlns:field="urn:openoffice:names:experimental:ooo-ms-interop:xmlns:field:1.0" xmlns:number="urn:oasis:names:tc:opendocument:xmlns:datastyle:1.0" xmlns:meta="urn:oasis:names:tc:opendocument:xmlns:meta:1.0" xmlns:loext="urn:org:documentfoundation:names:experimental:office:xmlns:loext:1.0" office:version="1.3" office:mimetype="application/vnd.oasis.opendocument.text">
- <office:meta><meta:creation-date>2026-05-20T14:21:07.925005514</meta:creation-date><meta:generator>LibreOffice/24.2.7.2$Linux_X86_64 LibreOffice_project/420$Build-2</meta:generator><dc:date>2026-09-27T17:57:08.695328741</dc:date><meta:editing-duration>P1DT17H41M58S</meta:editing-duration><meta:editing-cycles>155</meta:editing-cycles><meta:document-statistic meta:table-count="0" meta:image-count="0" meta:object-count="0" meta:page-count="6" meta:paragraph-count="64" meta:word-count="1856" meta:character-count="9894" meta:non-whitespace-character-count="8059"/></office:meta>
+ <office:meta><meta:creation-date>2026-05-20T14:21:07.925005514</meta:creation-date><meta:generator>LibreOffice/24.2.7.2$Linux_X86_64 LibreOffice_project/420$Build-2</meta:generator><dc:date>2026-11-13T15:39:33.273534725</dc:date><meta:editing-duration>P3DT21H34M26S</meta:editing-duration><meta:editing-cycles>224</meta:editing-cycles><meta:document-statistic meta:table-count="0" meta:image-count="0" meta:object-count="0" meta:page-count="8" meta:paragraph-count="91" meta:word-count="2578" meta:character-count="13769" meta:non-whitespace-character-count="11226"/></office:meta>
  <office:settings>
   <config:config-item-set config:name="ooo:view-settings">
-   <config:config-item config:name="ViewAreaTop" config:type="long">59690</config:config-item>
+   <config:config-item config:name="ViewAreaTop" config:type="long">43815</config:config-item>
    <config:config-item config:name="ViewAreaLeft" config:type="long">0</config:config-item>
    <config:config-item config:name="ViewAreaWidth" config:type="long">47468</config:config-item>
    <config:config-item config:name="ViewAreaHeight" config:type="long">22677</config:config-item>
@@ -13,12 +13,12 @@
    <config:config-item-map-indexed config:name="Views">
     <config:config-item-map-entry>
      <config:config-item config:name="ViewId" config:type="string">view2</config:config-item>
-     <config:config-item config:name="ViewLeft" config:type="long">28843</config:config-item>
-     <config:config-item config:name="ViewTop" config:type="long">61794</config:config-item>
+     <config:config-item config:name="ViewLeft" config:type="long">21184</config:config-item>
+     <config:config-item config:name="ViewTop" config:type="long">59806</config:config-item>
      <config:config-item config:name="VisibleLeft" config:type="long">0</config:config-item>
-     <config:config-item config:name="VisibleTop" config:type="long">59690</config:config-item>
+     <config:config-item config:name="VisibleTop" config:type="long">43815</config:config-item>
      <config:config-item config:name="VisibleRight" config:type="long">47466</config:config-item>
-     <config:config-item config:name="VisibleBottom" config:type="long">82365</config:config-item>
+     <config:config-item config:name="VisibleBottom" config:type="long">66490</config:config-item>
      <config:config-item config:name="ZoomType" config:type="short">0</config:config-item>
      <config:config-item config:name="ViewLayoutColumns" config:type="short">1</config:config-item>
      <config:config-item config:name="ViewLayoutBookMode" config:type="boolean">false</config:config-item>
@@ -138,7 +138,7 @@
    <config:config-item config:name="UseOldPrinterMetrics" config:type="boolean">false</config:config-item>
    <config:config-item config:name="RedlineProtectionKey" config:type="base64Binary"/>
    <config:config-item config:name="TabsRelativeToIndent" config:type="boolean">true</config:config-item>
-   <config:config-item config:name="Rsid" config:type="int">3967063</config:config-item>
+   <config:config-item config:name="Rsid" config:type="int">6045169</config:config-item>
    <config:config-item config:name="UpdateFromTemplate" config:type="boolean">true</config:config-item>
    <config:config-item config:name="ProtectForm" config:type="boolean">false</config:config-item>
    <config:config-item config:name="MsWordCompMinLineHeightByFly" config:type="boolean">false</config:config-item>
@@ -163,7 +163,7 @@
  <office:styles>
   <style:default-style style:family="graphic">
    <style:graphic-properties svg:stroke-color="#3465a4" draw:fill-color="#729fcf" fo:wrap-option="no-wrap" draw:shadow-offset-x="0.1181in" draw:shadow-offset-y="0.1181in" draw:start-line-spacing-horizontal="0.1114in" draw:start-line-spacing-vertical="0.1114in" draw:end-line-spacing-horizontal="0.1114in" draw:end-line-spacing-vertical="0.1114in" style:writing-mode="lr-tb" style:flow-with-text="false"/>
-   <style:paragraph-properties style:text-autospace="ideograph-alpha" style:line-break="strict" loext:tab-stop-distance="0in" style:font-independent-line-spacing="false">
+   <style:paragraph-properties style:text-autospace="ideograph-alpha" style:line-break="strict" loext:tab-stop-distance="0in" style:writing-mode="lr-tb" style:font-independent-line-spacing="false">
     <style:tab-stops/>
    </style:paragraph-properties>
    <style:text-properties style:use-window-font-color="true" loext:opacity="0%" style:font-name="Liberation Serif" fo:font-size="12pt" fo:language="en" fo:country="US" style:letter-kerning="true" style:font-name-asian="Noto Serif CJK SC" style:font-size-asian="10.5pt" style:language-asian="zh" style:country-asian="CN" style:font-name-complex="Noto Sans Devanagari1" style:font-size-complex="12pt" style:language-complex="hi" style:country-complex="IN"/>
@@ -200,6 +200,10 @@
   <style:style style:name="Heading_20_1" style:display-name="Heading 1" style:family="paragraph" style:parent-style-name="Heading" style:next-style-name="Text_20_body" style:default-outline-level="1" style:class="text">
    <style:paragraph-properties fo:margin-top="0.1665in" fo:margin-bottom="0.0835in" style:contextual-spacing="false"/>
    <style:text-properties fo:font-size="18pt" fo:font-weight="bold" style:font-size-asian="18pt" style:font-weight-asian="bold" style:font-size-complex="18pt" style:font-weight-complex="bold"/>
+  </style:style>
+  <style:style style:name="Horizontal_20_Line" style:display-name="Horizontal Line" style:family="paragraph" style:parent-style-name="Standard" style:next-style-name="Text_20_body" style:class="html">
+   <style:paragraph-properties fo:margin-top="0in" fo:margin-bottom="0.1965in" style:contextual-spacing="false" style:border-line-width-bottom="0.0008in 0.0016in 0.0008in" fo:padding="0in" fo:border-left="none" fo:border-right="none" fo:border-top="none" fo:border-bottom="0.2pt double #808080" text:number-lines="false" text:line-number="0" style:join-border="false"/>
+   <style:text-properties fo:font-size="6pt" style:font-size-asian="6pt" style:font-size-complex="6pt"/>
   </style:style>
   <style:style style:name="Numbering_20_Symbols" style:display-name="Numbering Symbols" style:family="text"/>
   <text:outline-style style:name="Outline">
@@ -335,19 +339,44 @@
   <style:style style:name="P19" style:family="paragraph" style:parent-style-name="Text_20_body">
    <style:text-properties officeooo:paragraph-rsid="0039b80e"/>
   </style:style>
-  <style:style style:name="P20" style:family="paragraph" style:parent-style-name="Heading_20_1">
+  <style:style style:name="P20" style:family="paragraph" style:parent-style-name="Text_20_body">
+   <style:text-properties officeooo:rsid="004910a1" officeooo:paragraph-rsid="004910a1"/>
+  </style:style>
+  <style:style style:name="P21" style:family="paragraph" style:parent-style-name="Text_20_body">
+   <style:text-properties officeooo:rsid="00526d21" officeooo:paragraph-rsid="00526d21"/>
+  </style:style>
+  <style:style style:name="P22" style:family="paragraph" style:parent-style-name="Text_20_body">
+   <style:text-properties officeooo:rsid="00536558" officeooo:paragraph-rsid="00536558"/>
+  </style:style>
+  <style:style style:name="P23" style:family="paragraph" style:parent-style-name="Heading_20_1">
    <style:paragraph-properties fo:break-before="page"/>
    <style:text-properties officeooo:rsid="003706ce" officeooo:paragraph-rsid="003706ce"/>
   </style:style>
-  <style:style style:name="P21" style:family="paragraph" style:parent-style-name="Heading_20_1">
+  <style:style style:name="P24" style:family="paragraph" style:parent-style-name="Heading_20_1">
    <style:paragraph-properties fo:break-before="page"/>
    <style:text-properties officeooo:rsid="0039b80e" officeooo:paragraph-rsid="0039b80e"/>
   </style:style>
-  <style:style style:name="P22" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L1">
+  <style:style style:name="P25" style:family="paragraph" style:parent-style-name="Heading_20_1">
+   <style:paragraph-properties fo:break-before="page"/>
+   <style:text-properties officeooo:rsid="005c3df1" officeooo:paragraph-rsid="005c3df1"/>
+  </style:style>
+  <style:style style:name="P26" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L1">
    <style:text-properties officeooo:rsid="00379676" officeooo:paragraph-rsid="00379676"/>
   </style:style>
-  <style:style style:name="P23" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L1">
+  <style:style style:name="P27" style:family="paragraph" style:parent-style-name="Text_20_body">
+   <style:text-properties officeooo:rsid="00379676" officeooo:paragraph-rsid="00379676"/>
+  </style:style>
+  <style:style style:name="P28" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L1">
    <style:text-properties officeooo:rsid="00390c22" officeooo:paragraph-rsid="00390c22"/>
+  </style:style>
+  <style:style style:name="P29" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L1">
+   <style:text-properties officeooo:rsid="004910a1" officeooo:paragraph-rsid="004910a1"/>
+  </style:style>
+  <style:style style:name="P30" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L1">
+   <style:text-properties officeooo:rsid="00526d21" officeooo:paragraph-rsid="00526d21"/>
+  </style:style>
+  <style:style style:name="P31" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L1">
+   <style:text-properties officeooo:rsid="00536558" officeooo:paragraph-rsid="00536558"/>
   </style:style>
   <style:style style:name="T1" style:family="text">
    <style:text-properties officeooo:rsid="0012bf49"/>
@@ -451,6 +480,84 @@
   <style:style style:name="T34" style:family="text">
    <style:text-properties officeooo:rsid="003c8857"/>
   </style:style>
+  <style:style style:name="T35" style:family="text">
+   <style:text-properties officeooo:rsid="003d8d77"/>
+  </style:style>
+  <style:style style:name="T36" style:family="text">
+   <style:text-properties officeooo:rsid="003deaea"/>
+  </style:style>
+  <style:style style:name="T37" style:family="text">
+   <style:text-properties officeooo:rsid="003fd0bc"/>
+  </style:style>
+  <style:style style:name="T38" style:family="text">
+   <style:text-properties officeooo:rsid="003fdfe4"/>
+  </style:style>
+  <style:style style:name="T39" style:family="text">
+   <style:text-properties officeooo:rsid="00419d05"/>
+  </style:style>
+  <style:style style:name="T40" style:family="text">
+   <style:text-properties officeooo:rsid="0042aa9c"/>
+  </style:style>
+  <style:style style:name="T41" style:family="text">
+   <style:text-properties officeooo:rsid="004378d0"/>
+  </style:style>
+  <style:style style:name="T42" style:family="text">
+   <style:text-properties officeooo:rsid="0045031c"/>
+  </style:style>
+  <style:style style:name="T43" style:family="text">
+   <style:text-properties officeooo:rsid="004656cd"/>
+  </style:style>
+  <style:style style:name="T44" style:family="text">
+   <style:text-properties officeooo:rsid="00471a79"/>
+  </style:style>
+  <style:style style:name="T45" style:family="text">
+   <style:text-properties officeooo:rsid="004910a1"/>
+  </style:style>
+  <style:style style:name="T46" style:family="text">
+   <style:text-properties officeooo:rsid="004a17e6"/>
+  </style:style>
+  <style:style style:name="T47" style:family="text">
+   <style:text-properties officeooo:rsid="004bc11e"/>
+  </style:style>
+  <style:style style:name="T48" style:family="text">
+   <style:text-properties officeooo:rsid="004d9cc7"/>
+  </style:style>
+  <style:style style:name="T49" style:family="text">
+   <style:text-properties officeooo:rsid="004f1a12"/>
+  </style:style>
+  <style:style style:name="T50" style:family="text">
+   <style:text-properties officeooo:rsid="0050a57c"/>
+  </style:style>
+  <style:style style:name="T51" style:family="text">
+   <style:text-properties officeooo:rsid="00526d21"/>
+  </style:style>
+  <style:style style:name="T52" style:family="text">
+   <style:text-properties officeooo:rsid="00536558"/>
+  </style:style>
+  <style:style style:name="T53" style:family="text">
+   <style:text-properties officeooo:rsid="005467cc"/>
+  </style:style>
+  <style:style style:name="T54" style:family="text">
+   <style:text-properties officeooo:rsid="005492eb"/>
+  </style:style>
+  <style:style style:name="T55" style:family="text">
+   <style:text-properties officeooo:rsid="00561041"/>
+  </style:style>
+  <style:style style:name="T56" style:family="text">
+   <style:text-properties officeooo:rsid="0057527c"/>
+  </style:style>
+  <style:style style:name="T57" style:family="text">
+   <style:text-properties officeooo:rsid="0057d398"/>
+  </style:style>
+  <style:style style:name="T58" style:family="text">
+   <style:text-properties officeooo:rsid="0058c297"/>
+  </style:style>
+  <style:style style:name="T59" style:family="text">
+   <style:text-properties officeooo:rsid="005a40dd"/>
+  </style:style>
+  <style:style style:name="T60" style:family="text">
+   <style:text-properties officeooo:rsid="005b2699"/>
+  </style:style>
   <text:list-style style:name="L1">
    <text:list-level-style-number text:level="1" text:style-name="Numbering_20_Symbols" loext:num-list-format="%1%." style:num-suffix="." style:num-format="1">
     <style:list-level-properties text:list-level-position-and-space-mode="label-alignment">
@@ -550,24 +657,68 @@
    <text:h text:style-name="P15" text:outline-level="1">Outline</text:h>
    <text:list text:style-name="L1">
     <text:list-item>
-     <text:p text:style-name="P22">Summoning</text:p>
+     <text:p text:style-name="P26">Summoning</text:p>
     </text:list-item>
     <text:list-item>
-     <text:p text:style-name="P22">Escape</text:p>
+     <text:p text:style-name="P26">Escape</text:p>
     </text:list-item>
     <text:list-item>
-     <text:p text:style-name="P22">Dungeon Infiltration</text:p>
+     <text:p text:style-name="P26">Dungeon Infiltration <text:span text:style-name="T45">and tampering</text:span></text:p>
     </text:list-item>
     <text:list-item>
-     <text:p text:style-name="P23">Rescue Noah(lose a leg)</text:p>
+     <text:p text:style-name="P28">Rescue Noah(lose a leg)</text:p>
     </text:list-item>
     <text:list-item>
-     <text:p text:style-name="P22">Resummoning</text:p>
+     <text:p text:style-name="P26">Resummoning</text:p>
+    </text:list-item>
+    <text:list-item>
+     <text:p text:style-name="P29">Learning from the prison</text:p>
+    </text:list-item>
+    <text:list-item>
+     <text:p text:style-name="P30">become spooky ghost</text:p>
+    </text:list-item>
+    <text:list-item>
+     <text:p text:style-name="P30">church gets involved</text:p>
+    </text:list-item>
+    <text:list-item>
+     <text:p text:style-name="P30">adapt and overcome</text:p>
+    </text:list-item>
+    <text:list-item>
+     <text:p text:style-name="P29">excommunication</text:p>
+    </text:list-item>
+    <text:list-item>
+     <text:p text:style-name="P29">Forest shattering</text:p>
+    </text:list-item>
+    <text:list-item>
+     <text:p text:style-name="P31">resolution</text:p>
     </text:list-item>
    </text:list>
    <text:p text:style-name="P16"/>
+   <text:h text:style-name="P25" text:outline-level="1">Imprisonment Scene</text:h>
    <text:h text:style-name="P18" text:outline-level="1">Rescue Aftermath Scene</text:h>
-   <text:p text:style-name="P19"><text:tab/>“<text:span text:style-name="T32">Alright, this is as good a place to stop as any.” I say. Moving on three legs is not fun. </text:span><text:span text:style-name="T33">Noah is still on my back so I lay down and let him off. Instead of standing he plops on the ground and leans against me staring off into space. </text:span><text:span text:style-name="T34">Well we’ve got time so let’s see where this goes.</text:span></text:p>
+   <text:p text:style-name="P19"><text:tab/>“<text:span text:style-name="T32">Alright, this is as good a place to stop as any.” I say. Moving on three legs is not fun. </text:span><text:span text:style-name="T33">Noah is still on my back so I lay down and let him off. Instead of standing he plops on the ground and leans against me staring off into space. </text:span><text:span text:style-name="T35">Right a lot has happened and not everyone has 600 years of experience to lean on. There’s no rush either.</text:span></text:p>
+   <text:p text:style-name="P19"><text:tab/>“<text:span text:style-name="T37">Did I make the right choice?” Noah asks.</text:span></text:p>
+   <text:p text:style-name="P19"><text:tab/>“<text:span text:style-name="T37">Yes”</text:span></text:p>
+   <text:p text:style-name="P19"><text:tab/>“<text:span text:style-name="T38">Then why do I feel so guilty?”</text:span></text:p>
+   <text:p text:style-name="P19"><text:tab/><text:span text:style-name="T41">I deflate, </text:span>“<text:span text:style-name="T41">Because someone still got hurt. It’s an awful feeling for an awful situation.</text:span><text:span text:style-name="T39">”</text:span></text:p>
+   <text:p text:style-name="P19"><text:tab/>“<text:span text:style-name="T42">You actually care?” Noah turns to me in shock. I suppress the eye roll because I probably did look pretty callous form his perspective. “Uh, I mean… um, </text:span><text:span text:style-name="T43">sorry,</text:span><text:span text:style-name="T42">” he stammers. I can’t suppress my eye roll that time.</text:span></text:p>
+   <text:p text:style-name="P19"><text:tab/>“<text:span text:style-name="T43">Don’t worry about it. I probably did look pretty callous. I do sympathize with the position I left you guys in, but sympathy only goes so far. I’m not willing to become the Empires tool for people I’ve only known for a few days.”</text:span></text:p>
+   <text:p text:style-name="P19"><text:tab/>“<text:span text:style-name="T44">Becoming a tool… I thought I was going to break.” Noah says as <text:s/>his yes start to water, “Everyday they worked us to exhaustion. They claimed it was because we were lying about you. That we had to know something about how you killed Randel. Alex and Kevin grew more and more hateful, but I’m just tired. I want to go home.” </text:span><text:span text:style-name="T46">He sobs.</text:span></text:p>
+   <text:p text:style-name="P19"><text:tab/>“<text:span text:style-name="T46">We are on the way.” I say and keep watch while the emotions run their course. The Wood are as empty and eerie as ever without even the noise of birds but I doubt Noah wants me to pay close attention to him right now. </text:span><text:span text:style-name="T47">The next time I check on him Noah has fallen asleep so I shrug and close my eyes too.</text:span></text:p>
+   <text:p text:style-name="Horizontal_20_Line"/>
+   <text:p text:style-name="Text_20_body"><text:tab/><text:span text:style-name="T48">Noah stirs and dawn greets me when my eyes open. That’s odd since it’s only been about an hour and time doesn’t really pass here anyway. I guess The Woods are reacting to Noah’s expectation. By this point he’s tensed up and frozen with only his fingers sifting through my fur. It looks like he forgot where he is so I say, “We’re still in The Woods. There’s no threat here.”</text:span></text:p>
+   <text:p text:style-name="Text_20_body"><text:tab/>“<text:span text:style-name="T49">Wait, that actually happened?” he says as he looks around, “We escaped? And we haven’t been found yet?”</text:span></text:p>
+   <text:p text:style-name="Text_20_body"><text:tab/>“<text:span text:style-name="T50">We’re in a space between worlds, they can’t follow us here. It’s also outside the System and too easy to get lost here. For that matter, we should stay in sight of each other. I don’t know if I can find you again if we get separated.”</text:span></text:p>
+   <text:p text:style-name="Text_20_body"><text:tab/><text:span text:style-name="T50">Noah’s eyes go unfocused as he paws at the air before mumbling, “mana suppression?” </text:span><text:span text:style-name="T51">A few moments pass before he speaks up, “That’s ominous. Um, about before I’m sorry for breaking down.”</text:span></text:p>
+   <text:p text:style-name="Text_20_body"><text:soft-page-break/><text:tab/><text:span text:style-name="T51">Before he can continue I say, “There’s nothing to apologize for. Feelings are meant to be felt. Especially the negative ones. </text:span><text:span text:style-name="T52">Your ‘break down’ was the correct reaction.</text:span><text:span text:style-name="T51">” </text:span><text:span text:style-name="T52">While my words sink in I shift back to human form since two legs are easier to walk on than three. I could reform my arm but I would have to figure out where to pull material from without looking misshapen. “Now, it’s time to decide where to go. We can head straight to New York, maybe Japan if the forests haven’t changed too much in the past decades. Unless you have a plan in mind </text:span><text:span text:style-name="T53">though</text:span><text:span text:style-name="T52"> I would recommend visiting my benefactor first. Kate gives good advice and can give you more options than I can.”</text:span></text:p>
+   <text:p text:style-name="Text_20_body"><text:tab/>“<text:span text:style-name="T53">New York? Like Earth New York? We can actually go home?” Noah says eyes wide, “I thought we were stuck here since you were still here.”</text:span></text:p>
+   <text:p text:style-name="Text_20_body"><text:tab/>“<text:span text:style-name="T54">Nope, I’ve been commuting the entire time.”</text:span></text:p>
+   <text:p text:style-name="Text_20_body"><text:tab/>“<text:span text:style-name="T54">But why would you want to return?”</text:span></text:p>
+   <text:p text:style-name="Text_20_body"><text:tab/>“<text:span text:style-name="T54">Curiosity and spite. </text:span><text:span text:style-name="T57">I’m </text:span><text:span text:style-name="T59">not a fan of empires and this one tried to conscript me. I want to see them choke on my defiance. Maybe they will even mellow out and compromise. That would be a pleasant surprise.”</text:span></text:p>
+   <text:p text:style-name="Text_20_body"><text:tab/>“<text:span text:style-name="T60">That sounds… dangerous.”</text:span></text:p>
+   <text:p text:style-name="Text_20_body"><text:tab/><text:span text:style-name="T60">I giggle at Noah’s diplomatic reply, “Oh, it’s extraordinarily dangerous, but I’m not exactly mortal. It’s a gamble but I’m betting that they can’t actually kill me.” I wave the stump of my arm and earn a grimace from him, “Even this is barely an annoyance. Now how about we go see Kate since you haven’t made a decision yet. She’s on the way to Earth anyway.”</text:span></text:p>
+   <text:p text:style-name="Horizontal_20_Line"/>
+   <text:p text:style-name="Text_20_body"/>
    <text:h text:style-name="P15" text:outline-level="1">Escape Scene</text:h>
    <text:p text:style-name="P9"><text:tab/>Entering The Woods is the most important trick I picked up from Hecate. It’s the concept of a forest imprinted on magic and acts as a bridge connecting every forest that exists. It’s also a place that’s based more on perception than physics <text:span text:style-name="T9">so the resistance I felt trying to cross over meant someone was watching me. It would be easy to drag them to their doom into The Woods.</text:span></text:p>
    <text:p text:style-name="P5"><text:tab/>“<text:span text:style-name="T8">That’s far enough.” Randel says.</text:span></text:p>
