@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <office:document xmlns:css3t="http://www.w3.org/TR/css3-text/" xmlns:grddl="http://www.w3.org/2003/g/data-view#" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xforms="http://www.w3.org/2002/xforms" xmlns:dom="http://www.w3.org/2001/xml-events" xmlns:script="urn:oasis:names:tc:opendocument:xmlns:script:1.0" xmlns:form="urn:oasis:names:tc:opendocument:xmlns:form:1.0" xmlns:math="http://www.w3.org/1998/Math/MathML" xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0" xmlns:ooo="http://openoffice.org/2004/office" xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0" xmlns:config="urn:oasis:names:tc:opendocument:xmlns:config:1.0" xmlns:ooow="http://openoffice.org/2004/writer" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:drawooo="http://openoffice.org/2010/draw" xmlns:oooc="http://openoffice.org/2004/calc" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:calcext="urn:org:documentfoundation:names:experimental:calc:xmlns:calcext:1.0" xmlns:style="urn:oasis:names:tc:opendocument:xmlns:style:1.0" xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0" xmlns:of="urn:oasis:names:tc:opendocument:xmlns:of:1.2" xmlns:tableooo="http://openoffice.org/2009/table" xmlns:draw="urn:oasis:names:tc:opendocument:xmlns:drawing:1.0" xmlns:dr3d="urn:oasis:names:tc:opendocument:xmlns:dr3d:1.0" xmlns:rpt="http://openoffice.org/2005/report" xmlns:formx="urn:openoffice:names:experimental:ooxml-odf-interop:xmlns:form:1.0" xmlns:svg="urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0" xmlns:chart="urn:oasis:names:tc:opendocument:xmlns:chart:1.0" xmlns:officeooo="http://openoffice.org/2009/office" xmlns:table="urn:oasis:names:tc:opendocument:xmlns:table:1.0" xmlns:field="urn:openoffice:names:experimental:ooo-ms-interop:xmlns:field:1.0" xmlns:number="urn:oasis:names:tc:opendocument:xmlns:datastyle:1.0" xmlns:meta="urn:oasis:names:tc:opendocument:xmlns:meta:1.0" xmlns:loext="urn:org:documentfoundation:names:experimental:office:xmlns:loext:1.0" office:version="1.3" office:mimetype="application/vnd.oasis.opendocument.text">
- <office:meta><meta:creation-date>2026-05-20T14:21:07.925005514</meta:creation-date><meta:generator>LibreOffice/24.2.7.2$Linux_X86_64 LibreOffice_project/420$Build-2</meta:generator><dc:date>2026-11-13T15:39:33.273534725</dc:date><meta:editing-duration>P3DT21H34M26S</meta:editing-duration><meta:editing-cycles>224</meta:editing-cycles><meta:document-statistic meta:table-count="0" meta:image-count="0" meta:object-count="0" meta:page-count="8" meta:paragraph-count="91" meta:word-count="2578" meta:character-count="13769" meta:non-whitespace-character-count="11226"/></office:meta>
+ <office:meta><meta:creation-date>2026-05-20T14:21:07.925005514</meta:creation-date><meta:generator>LibreOffice/24.2.7.2$Linux_X86_64 LibreOffice_project/420$Build-2</meta:generator><dc:date>2026-12-16T13:58:14.897225479</dc:date><meta:editing-duration>P8DT6H50M55S</meta:editing-duration><meta:editing-cycles>343</meta:editing-cycles><meta:document-statistic meta:table-count="0" meta:image-count="0" meta:object-count="0" meta:page-count="13" meta:paragraph-count="154" meta:word-count="4722" meta:character-count="24972" meta:non-whitespace-character-count="20292"/></office:meta>
  <office:settings>
   <config:config-item-set config:name="ooo:view-settings">
-   <config:config-item config:name="ViewAreaTop" config:type="long">43815</config:config-item>
+   <config:config-item config:name="ViewAreaTop" config:type="long">108373</config:config-item>
    <config:config-item config:name="ViewAreaLeft" config:type="long">0</config:config-item>
    <config:config-item config:name="ViewAreaWidth" config:type="long">47468</config:config-item>
    <config:config-item config:name="ViewAreaHeight" config:type="long">22677</config:config-item>
@@ -13,12 +13,12 @@
    <config:config-item-map-indexed config:name="Views">
     <config:config-item-map-entry>
      <config:config-item config:name="ViewId" config:type="string">view2</config:config-item>
-     <config:config-item config:name="ViewLeft" config:type="long">21184</config:config-item>
-     <config:config-item config:name="ViewTop" config:type="long">59806</config:config-item>
+     <config:config-item config:name="ViewLeft" config:type="long">24119</config:config-item>
+     <config:config-item config:name="ViewTop" config:type="long">124631</config:config-item>
      <config:config-item config:name="VisibleLeft" config:type="long">0</config:config-item>
-     <config:config-item config:name="VisibleTop" config:type="long">43815</config:config-item>
+     <config:config-item config:name="VisibleTop" config:type="long">108373</config:config-item>
      <config:config-item config:name="VisibleRight" config:type="long">47466</config:config-item>
-     <config:config-item config:name="VisibleBottom" config:type="long">66490</config:config-item>
+     <config:config-item config:name="VisibleBottom" config:type="long">131048</config:config-item>
      <config:config-item config:name="ZoomType" config:type="short">0</config:config-item>
      <config:config-item config:name="ViewLayoutColumns" config:type="short">1</config:config-item>
      <config:config-item config:name="ViewLayoutBookMode" config:type="boolean">false</config:config-item>
@@ -138,7 +138,7 @@
    <config:config-item config:name="UseOldPrinterMetrics" config:type="boolean">false</config:config-item>
    <config:config-item config:name="RedlineProtectionKey" config:type="base64Binary"/>
    <config:config-item config:name="TabsRelativeToIndent" config:type="boolean">true</config:config-item>
-   <config:config-item config:name="Rsid" config:type="int">6045169</config:config-item>
+   <config:config-item config:name="Rsid" config:type="int">9441390</config:config-item>
    <config:config-item config:name="UpdateFromTemplate" config:type="boolean">true</config:config-item>
    <config:config-item config:name="ProtectForm" config:type="boolean">false</config:config-item>
    <config:config-item config:name="MsWordCompMinLineHeightByFly" config:type="boolean">false</config:config-item>
@@ -163,7 +163,7 @@
  <office:styles>
   <style:default-style style:family="graphic">
    <style:graphic-properties svg:stroke-color="#3465a4" draw:fill-color="#729fcf" fo:wrap-option="no-wrap" draw:shadow-offset-x="0.1181in" draw:shadow-offset-y="0.1181in" draw:start-line-spacing-horizontal="0.1114in" draw:start-line-spacing-vertical="0.1114in" draw:end-line-spacing-horizontal="0.1114in" draw:end-line-spacing-vertical="0.1114in" style:writing-mode="lr-tb" style:flow-with-text="false"/>
-   <style:paragraph-properties style:text-autospace="ideograph-alpha" style:line-break="strict" loext:tab-stop-distance="0in" style:writing-mode="lr-tb" style:font-independent-line-spacing="false">
+   <style:paragraph-properties style:text-autospace="ideograph-alpha" style:line-break="strict" loext:tab-stop-distance="0in" style:font-independent-line-spacing="false">
     <style:tab-stops/>
    </style:paragraph-properties>
    <style:text-properties style:use-window-font-color="true" loext:opacity="0%" style:font-name="Liberation Serif" fo:font-size="12pt" fo:language="en" fo:country="US" style:letter-kerning="true" style:font-name-asian="Noto Serif CJK SC" style:font-size-asian="10.5pt" style:language-asian="zh" style:country-asian="CN" style:font-name-complex="Noto Sans Devanagari1" style:font-size-complex="12pt" style:language-complex="hi" style:country-complex="IN"/>
@@ -350,33 +350,95 @@
   </style:style>
   <style:style style:name="P23" style:family="paragraph" style:parent-style-name="Heading_20_1">
    <style:paragraph-properties fo:break-before="page"/>
+   <style:text-properties officeooo:rsid="005c3df1" officeooo:paragraph-rsid="005c3df1"/>
+  </style:style>
+  <style:style style:name="P24" style:family="paragraph" style:parent-style-name="Text_20_body">
+   <style:text-properties officeooo:paragraph-rsid="005c3df1"/>
+  </style:style>
+  <style:style style:name="P25" style:family="paragraph" style:parent-style-name="Text_20_body">
+   <style:text-properties officeooo:rsid="0070d0dd" officeooo:paragraph-rsid="0070d0dd"/>
+  </style:style>
+  <style:style style:name="P26" style:family="paragraph" style:parent-style-name="Text_20_body">
+   <style:text-properties officeooo:rsid="0070d0dd" officeooo:paragraph-rsid="0075ead0"/>
+  </style:style>
+  <style:style style:name="P27" style:family="paragraph" style:parent-style-name="Text_20_body">
+   <style:text-properties officeooo:rsid="0075ead0" officeooo:paragraph-rsid="0075ead0"/>
+  </style:style>
+  <style:style style:name="P28" style:family="paragraph" style:parent-style-name="Text_20_body">
+   <style:text-properties officeooo:rsid="007e4d85" officeooo:paragraph-rsid="007e4d85"/>
+  </style:style>
+  <style:style style:name="P29" style:family="paragraph" style:parent-style-name="Heading_20_1">
+   <style:paragraph-properties fo:break-before="page"/>
+   <style:text-properties officeooo:rsid="0082fc2b" officeooo:paragraph-rsid="0082fc2b"/>
+  </style:style>
+  <style:style style:name="P30" style:family="paragraph" style:parent-style-name="Text_20_body">
+   <style:text-properties officeooo:rsid="0082fc2b" officeooo:paragraph-rsid="0082fc2b"/>
+  </style:style>
+  <style:style style:name="P31" style:family="paragraph" style:parent-style-name="Text_20_body">
+   <style:text-properties officeooo:rsid="00833e93" officeooo:paragraph-rsid="00833e93"/>
+  </style:style>
+  <style:style style:name="P32" style:family="paragraph" style:parent-style-name="Heading_20_1">
+   <style:paragraph-properties fo:break-before="page"/>
+   <style:text-properties officeooo:rsid="0086d233" officeooo:paragraph-rsid="0086d233"/>
+  </style:style>
+  <style:style style:name="P33" style:family="paragraph" style:parent-style-name="Text_20_body">
+   <style:text-properties officeooo:paragraph-rsid="0086d233"/>
+  </style:style>
+  <style:style style:name="P34" style:family="paragraph" style:parent-style-name="Text_20_body">
+   <style:text-properties officeooo:rsid="008e3822" officeooo:paragraph-rsid="008e3822"/>
+  </style:style>
+  <style:style style:name="P35" style:family="paragraph" style:parent-style-name="Heading_20_1">
+   <style:paragraph-properties fo:break-before="page"/>
    <style:text-properties officeooo:rsid="003706ce" officeooo:paragraph-rsid="003706ce"/>
   </style:style>
-  <style:style style:name="P24" style:family="paragraph" style:parent-style-name="Heading_20_1">
+  <style:style style:name="P36" style:family="paragraph" style:parent-style-name="Heading_20_1">
    <style:paragraph-properties fo:break-before="page"/>
-   <style:text-properties officeooo:rsid="0039b80e" officeooo:paragraph-rsid="0039b80e"/>
+   <style:text-properties officeooo:rsid="0086d233" officeooo:paragraph-rsid="0086d233"/>
   </style:style>
-  <style:style style:name="P25" style:family="paragraph" style:parent-style-name="Heading_20_1">
+  <style:style style:name="P37" style:family="paragraph" style:parent-style-name="Heading_20_1" style:list-style-name="">
+   <style:paragraph-properties fo:break-before="page"/>
+   <style:text-properties officeooo:rsid="0082fc2b" officeooo:paragraph-rsid="0082fc2b"/>
+  </style:style>
+  <style:style style:name="P38" style:family="paragraph" style:parent-style-name="Heading_20_1">
    <style:paragraph-properties fo:break-before="page"/>
    <style:text-properties officeooo:rsid="005c3df1" officeooo:paragraph-rsid="005c3df1"/>
   </style:style>
-  <style:style style:name="P26" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L1">
+  <style:style style:name="P39" style:family="paragraph" style:parent-style-name="Heading_20_1">
+   <style:paragraph-properties fo:break-before="page"/>
+   <style:text-properties officeooo:rsid="0039b80e" officeooo:paragraph-rsid="0039b80e"/>
+  </style:style>
+  <style:style style:name="P40" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L1">
    <style:text-properties officeooo:rsid="00379676" officeooo:paragraph-rsid="00379676"/>
   </style:style>
-  <style:style style:name="P27" style:family="paragraph" style:parent-style-name="Text_20_body">
-   <style:text-properties officeooo:rsid="00379676" officeooo:paragraph-rsid="00379676"/>
-  </style:style>
-  <style:style style:name="P28" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L1">
+  <style:style style:name="P41" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L1">
    <style:text-properties officeooo:rsid="00390c22" officeooo:paragraph-rsid="00390c22"/>
   </style:style>
-  <style:style style:name="P29" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L1">
-   <style:text-properties officeooo:rsid="004910a1" officeooo:paragraph-rsid="004910a1"/>
+  <style:style style:name="P42" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L1">
+   <style:text-properties officeooo:rsid="007e4d85" officeooo:paragraph-rsid="007e4d85"/>
   </style:style>
-  <style:style style:name="P30" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L1">
+  <style:style style:name="P43" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L1">
+   <style:text-properties officeooo:rsid="008e3822" officeooo:paragraph-rsid="008e3822"/>
+  </style:style>
+  <style:style style:name="P44" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L1">
+   <style:text-properties officeooo:rsid="00833e93" officeooo:paragraph-rsid="00833e93"/>
+  </style:style>
+  <style:style style:name="P45" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L1">
    <style:text-properties officeooo:rsid="00526d21" officeooo:paragraph-rsid="00526d21"/>
   </style:style>
-  <style:style style:name="P31" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L1">
+  <style:style style:name="P46" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L1">
+   <style:text-properties officeooo:rsid="004910a1" officeooo:paragraph-rsid="004910a1"/>
+  </style:style>
+  <style:style style:name="P47" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="L1">
    <style:text-properties officeooo:rsid="00536558" officeooo:paragraph-rsid="00536558"/>
+  </style:style>
+  <style:style style:name="P48" style:family="paragraph" style:parent-style-name="Text_20_body" style:list-style-name="">
+   <style:text-properties officeooo:rsid="0082fc2b" officeooo:paragraph-rsid="0082fc2b"/>
+  </style:style>
+  <style:style style:name="P49" style:family="paragraph" style:parent-style-name="Text_20_body">
+   <style:text-properties officeooo:rsid="0082fc2b" officeooo:paragraph-rsid="0082fc2b"/>
+  </style:style>
+  <style:style style:name="P50" style:family="paragraph" style:parent-style-name="Text_20_body">
+   <style:text-properties officeooo:rsid="0090106e" officeooo:paragraph-rsid="0090106e"/>
   </style:style>
   <style:style style:name="T1" style:family="text">
    <style:text-properties officeooo:rsid="0012bf49"/>
@@ -558,6 +620,123 @@
   <style:style style:name="T60" style:family="text">
    <style:text-properties officeooo:rsid="005b2699"/>
   </style:style>
+  <style:style style:name="T61" style:family="text">
+   <style:text-properties officeooo:rsid="005c3df1"/>
+  </style:style>
+  <style:style style:name="T62" style:family="text">
+   <style:text-properties officeooo:rsid="005d45f0"/>
+  </style:style>
+  <style:style style:name="T63" style:family="text">
+   <style:text-properties officeooo:rsid="005d47f0"/>
+  </style:style>
+  <style:style style:name="T64" style:family="text">
+   <style:text-properties officeooo:rsid="005fc870"/>
+  </style:style>
+  <style:style style:name="T65" style:family="text">
+   <style:text-properties officeooo:rsid="0060a112"/>
+  </style:style>
+  <style:style style:name="T66" style:family="text">
+   <style:text-properties officeooo:rsid="0062896b"/>
+  </style:style>
+  <style:style style:name="T67" style:family="text">
+   <style:text-properties officeooo:rsid="0063836e"/>
+  </style:style>
+  <style:style style:name="T68" style:family="text">
+   <style:text-properties officeooo:rsid="0064538d"/>
+  </style:style>
+  <style:style style:name="T69" style:family="text">
+   <style:text-properties officeooo:rsid="0064c12d"/>
+  </style:style>
+  <style:style style:name="T70" style:family="text">
+   <style:text-properties officeooo:rsid="0066ecdd"/>
+  </style:style>
+  <style:style style:name="T71" style:family="text">
+   <style:text-properties officeooo:rsid="0068c6e7"/>
+  </style:style>
+  <style:style style:name="T72" style:family="text">
+   <style:text-properties officeooo:rsid="00694b1a"/>
+  </style:style>
+  <style:style style:name="T73" style:family="text">
+   <style:text-properties officeooo:rsid="006a2b15"/>
+  </style:style>
+  <style:style style:name="T74" style:family="text">
+   <style:text-properties officeooo:rsid="006c083c"/>
+  </style:style>
+  <style:style style:name="T75" style:family="text">
+   <style:text-properties officeooo:rsid="006f892e"/>
+  </style:style>
+  <style:style style:name="T76" style:family="text">
+   <style:text-properties officeooo:rsid="006fd965"/>
+  </style:style>
+  <style:style style:name="T77" style:family="text">
+   <style:text-properties officeooo:rsid="00723cd0"/>
+  </style:style>
+  <style:style style:name="T78" style:family="text">
+   <style:text-properties officeooo:rsid="007434d4"/>
+  </style:style>
+  <style:style style:name="T79" style:family="text">
+   <style:text-properties officeooo:rsid="0075ead0"/>
+  </style:style>
+  <style:style style:name="T80" style:family="text">
+   <style:text-properties officeooo:rsid="007614a5"/>
+  </style:style>
+  <style:style style:name="T81" style:family="text">
+   <style:text-properties officeooo:rsid="00781215"/>
+  </style:style>
+  <style:style style:name="T82" style:family="text">
+   <style:text-properties officeooo:rsid="007a450f"/>
+  </style:style>
+  <style:style style:name="T83" style:family="text">
+   <style:text-properties officeooo:rsid="007a8d1b"/>
+  </style:style>
+  <style:style style:name="T84" style:family="text">
+   <style:text-properties officeooo:rsid="007beef4"/>
+  </style:style>
+  <style:style style:name="T85" style:family="text">
+   <style:text-properties officeooo:rsid="007caa5e"/>
+  </style:style>
+  <style:style style:name="T86" style:family="text">
+   <style:text-properties officeooo:rsid="007e4d85"/>
+  </style:style>
+  <style:style style:name="T87" style:family="text">
+   <style:text-properties officeooo:rsid="00802c2f"/>
+  </style:style>
+  <style:style style:name="T88" style:family="text">
+   <style:text-properties officeooo:rsid="0082fc2b"/>
+  </style:style>
+  <style:style style:name="T89" style:family="text">
+   <style:text-properties officeooo:rsid="008451f9"/>
+  </style:style>
+  <style:style style:name="T90" style:family="text">
+   <style:text-properties officeooo:rsid="0085411b"/>
+  </style:style>
+  <style:style style:name="T91" style:family="text">
+   <style:text-properties officeooo:rsid="0086d233"/>
+  </style:style>
+  <style:style style:name="T92" style:family="text">
+   <style:text-properties officeooo:rsid="0089775e"/>
+  </style:style>
+  <style:style style:name="T93" style:family="text">
+   <style:text-properties officeooo:rsid="00898e4a"/>
+  </style:style>
+  <style:style style:name="T94" style:family="text">
+   <style:text-properties officeooo:rsid="00899dac"/>
+  </style:style>
+  <style:style style:name="T95" style:family="text">
+   <style:text-properties officeooo:rsid="0089b490"/>
+  </style:style>
+  <style:style style:name="T96" style:family="text">
+   <style:text-properties officeooo:rsid="0089dcc9"/>
+  </style:style>
+  <style:style style:name="T97" style:family="text">
+   <style:text-properties officeooo:rsid="008cbaec"/>
+  </style:style>
+  <style:style style:name="T98" style:family="text">
+   <style:text-properties officeooo:rsid="008e3822"/>
+  </style:style>
+  <style:style style:name="T99" style:family="text">
+   <style:text-properties officeooo:rsid="0090106e"/>
+  </style:style>
   <text:list-style style:name="L1">
    <text:list-level-style-number text:level="1" text:style-name="Numbering_20_Symbols" loext:num-list-format="%1%." style:num-suffix="." style:num-format="1">
     <style:list-level-properties text:list-level-position-and-space-mode="label-alignment">
@@ -637,7 +816,7 @@
    <text:p text:style-name="P1"/>
    <text:p text:style-name="P2">Goal: <text:span text:style-name="T3">Show the flaws of ‘might makes right.’ Strength takes a tremendous amount of upkeep and tends to make enemies.</text:span></text:p>
    <text:p text:style-name="P2"/>
-   <text:p text:style-name="P14">The System pulls power from the endless supply of the underworld and vents the exhaust into space to avoid ‘overheating.’ Dungeons slowly scale up their threat to provoke nearby settlements.</text:p>
+   <text:p text:style-name="P14">The System pulls power from the endless supply of the underworld and vents the exhaust into space to avoid ‘overheating.’ Dungeons slowly scale up their threat to provoke nearby settlements. <text:span text:style-name="T68">Killing monsters also escalates a dungeon but it counters the passive increase.</text:span></text:p>
    <text:p text:style-name="P3"/>
    <text:p text:style-name="P7">Origin</text:p>
    <text:p text:style-name="P7"/>
@@ -657,44 +836,115 @@
    <text:h text:style-name="P15" text:outline-level="1">Outline</text:h>
    <text:list text:style-name="L1">
     <text:list-item>
-     <text:p text:style-name="P26">Summoning</text:p>
+     <text:p text:style-name="P40">Summoning</text:p>
     </text:list-item>
     <text:list-item>
-     <text:p text:style-name="P26">Escape</text:p>
+     <text:p text:style-name="P40">Escape</text:p>
     </text:list-item>
     <text:list-item>
-     <text:p text:style-name="P26">Dungeon Infiltration <text:span text:style-name="T45">and tampering</text:span></text:p>
+     <text:p text:style-name="P40">Dungeon Infiltration <text:span text:style-name="T45">and tampering</text:span></text:p>
     </text:list-item>
     <text:list-item>
-     <text:p text:style-name="P28">Rescue Noah(lose a leg)</text:p>
+     <text:p text:style-name="P41">Rescue Noah(lose a <text:span text:style-name="T88">arm</text:span>)</text:p>
     </text:list-item>
     <text:list-item>
-     <text:p text:style-name="P26">Resummoning</text:p>
+     <text:p text:style-name="P40">Resummoning</text:p>
     </text:list-item>
     <text:list-item>
-     <text:p text:style-name="P29">Learning from the prison</text:p>
+     <text:p text:style-name="P42">Alex’<text:span text:style-name="T98">s end</text:span></text:p>
+     <text:list>
+      <text:list-item>
+       <text:p text:style-name="P43">Kim figures out how to infiltrate the System as a monster core</text:p>
+      </text:list-item>
+      <text:list-item>
+       <text:p text:style-name="P43">Kim decides to offer Alex one last chance at escape</text:p>
+      </text:list-item>
+      <text:list-item>
+       <text:p text:style-name="P43"/>
+      </text:list-item>
+     </text:list>
     </text:list-item>
     <text:list-item>
-     <text:p text:style-name="P30">become spooky ghost</text:p>
+     <text:p text:style-name="P44">horrific prison break</text:p>
     </text:list-item>
     <text:list-item>
-     <text:p text:style-name="P30">church gets involved</text:p>
+     <text:p text:style-name="P45">adapt and overcome</text:p>
     </text:list-item>
     <text:list-item>
-     <text:p text:style-name="P30">adapt and overcome</text:p>
+     <text:p text:style-name="P46">excommunication</text:p>
     </text:list-item>
     <text:list-item>
-     <text:p text:style-name="P29">excommunication</text:p>
+     <text:p text:style-name="P46">Forest shattering</text:p>
     </text:list-item>
     <text:list-item>
-     <text:p text:style-name="P29">Forest shattering</text:p>
-    </text:list-item>
-    <text:list-item>
-     <text:p text:style-name="P31">resolution</text:p>
+     <text:p text:style-name="P47">resolution</text:p>
     </text:list-item>
    </text:list>
    <text:p text:style-name="P16"/>
-   <text:h text:style-name="P25" text:outline-level="1">Imprisonment Scene</text:h>
+   <text:h text:style-name="P32" text:outline-level="1">Prison Break</text:h>
+   <text:p text:style-name="P33"/>
+   <text:h text:style-name="P37" text:outline-level="1">Alex scene</text:h>
+   <text:p text:style-name="P30"><text:tab/><text:span text:style-name="T92">A few days pass without visitors letting me poke and prod at things in peace. I may not be very skilled at enchanting but I can at least get a feel for things. Being able to move around in my own body and see with my own eyes is a massive help too. The System’s setup in two layers for lack of a better term. One that drains any mana it touches and another that probably houses all the important bits. Anything magical has to be attached to that second layer or it gets sucked up by the flow between them. The ‘mana suppression’ field in this cell is really just a clogged drain.</text:span></text:p>
+   <text:p text:style-name="P30"><text:tab/><text:span text:style-name="T92">Figuring out how to worm my way into the System took most of the time but now I can come and go as I please. Even better the bars don’t zap me as a fox since I used illusions to mimic </text:span><text:span text:style-name="T93">an enchantment</text:span><text:span text:style-name="T92">. </text:span><text:span text:style-name="T93">Now the fun can start.</text:span></text:p>
+   <text:p text:style-name="P30"><text:tab/>“<text:span text:style-name="T93">Damn it.” I whine. I need to settle things with Alex. Greg is enough of a prick I don’t mind writing him off, but Alex is </text:span><text:span text:style-name="T94">at least </text:span><text:span text:style-name="T93">trying to be friendly. </text:span><text:span text:style-name="T95">Noah could use a check in too.</text:span></text:p>
+   <text:p text:style-name="P30"><text:tab/><text:span text:style-name="T94">Destination decided I set out only to find </text:span><text:span text:style-name="T96">a</text:span><text:span text:style-name="T94"> surprise. My cell is one of about a dozen and there are illusions hiding them from inside the cell. In the hallway I can now see that I have several neighbors and a few guards. Putting on a camouflage illusion before leaving was a good idea.</text:span></text:p>
+   <text:p text:style-name="P30"><text:tab/><text:span text:style-name="T94">The trio of guards in the main room of the dungeon supplies my second surprise. I can feel their presence. My System body had been insulting me from it, but now I can feel the amount of mana radiating from them. It is an obscene amount but I guess if you have a global vacuum cleaner to deal with it there’s not a problem. It also explains how Randel was able to find me so easily. That’s not a problem anymore since I’m too weak without System augments to have that kind of presence.</text:span></text:p>
+   <text:p text:style-name="P30"><text:tab/><text:span text:style-name="T95">The third surprise I get is the increased guard presence in the halls. It really isn’t very surprising when I think about it but they do make navigating a little tricky. The most important surprise is that kitchen I find is absolutely packed with meat. I only stay around long enough to get a sample of each type but I’m making a mental note of this. I will be back.</text:span></text:p>
+   <text:p text:style-name="P30"><text:tab/><text:span text:style-name="T96">The day isn’t over by the time I find Alex’s room. Some illusions to dampen sound and make me look transparent. Hopefully looking like a cute ghost fox makes things less threatening. Regardless it’s time to lay in ambush for her return like a creep.</text:span></text:p>
+   <text:p text:style-name="P30"><text:tab/>“<text:span text:style-name="T96">Hello Alex.” I say when Alex finally returns, “Can we talk?”</text:span></text:p>
+   <text:p text:style-name="P30"><text:tab/><text:span text:style-name="T96">She shrieks, “Why are you here? How?”</text:span></text:p>
+   <text:p text:style-name="P30"><text:tab/>“<text:span text:style-name="T96">Magic, of course, but I’m here because I don’t like seeing you caught in the crossfire.”</text:span></text:p>
+   <text:p text:style-name="P30"><text:tab/>“<text:span text:style-name="T97">Then why don’t you just stop resisting?”</text:span></text:p>
+   <text:p text:style-name="P30"><text:tab/><text:span text:style-name="T97">I roll my eyes, “I will not obey a master that holds me in contempt. I’m not budging on that. I’m offering to help you escape to Earth for a third time. There won’t be a fourth so I hope you take it.”</text:span></text:p>
+   <text:p text:style-name="P30"><text:tab/><text:span text:style-name="T97">She snorts, “Not this again. It won’t work. I don’t know where you took Noah but Tarrick will bring him back and there will be hell to pay. I’m not going to get caught up in that.”</text:span></text:p>
+   <text:p text:style-name="P30"><text:soft-page-break/><text:tab/>“<text:span text:style-name="T97">Why so much confidence in Tarrick?”</text:span></text:p>
+   <text:p text:style-name="P30"><text:tab/>“<text:span text:style-name="T97">You’re here now aren’t you?”</text:span></text:p>
+   <text:p text:style-name="P30"><text:tab/><text:span text:style-name="T97">I cock my head in confusion, “Yeah because he can’t stop me.”</text:span></text:p>
+   <text:p text:style-name="P30"><text:tab/>“<text:span text:style-name="T97">You’re in </text:span><text:span text:style-name="T98">a</text:span><text:span text:style-name="T97"> prison </text:span><text:span text:style-name="T98">cell</text:span><text:span text:style-name="T97">. He brought you back, he can do it again and he will do it Noah too.”</text:span></text:p>
+   <text:p text:style-name="P30"><text:tab/>“<text:span text:style-name="T99">Not really. The summoning doesn’t work without a System connection. I wasn’t ready to leave Tritos completely but Noah’s not coming back. It wouldn’t be hard to get you severed from the System and out of reach too.”</text:span></text:p>
+   <text:p text:style-name="P30"><text:tab/><text:span text:style-name="T99">I can almost see my words work their way through the woman as her expression grows darker, “You expect me to believe that you let yourself get captured?”</text:span></text:p>
+   <text:p text:style-name="P50"><text:tab/>“Um, yes?”</text:p>
+   <text:p text:style-name="P50"><text:tab/>“I don’t know what kind of scheme you are pulling but I’m not buying it. There is no way that you would still be around here if you actually had a way back to Earth. Now, you’re saying that you volunteered for prison! For what!? Shits and giggles!?</text:p>
+   <text:p text:style-name="P30"/>
+   <text:h text:style-name="P48" text:outline-level="1">Kim explains that Alex is caught in the crossfire.</text:h>
+   <text:h text:style-name="P48" text:outline-level="1">She offers to try sneaking Alex back to Earth.</text:h>
+   <text:h text:style-name="P48" text:outline-level="1">Alex instead wants to negotiate a compromise between Kim and the Empire.</text:h>
+   <text:h text:style-name="P48" text:outline-level="1">Kim says she will leave if Tarrick makes the request without a demand. She feels like she is giving Alex the rope to hang herself with.</text:h>
+   <text:h text:style-name="P48" text:outline-level="1">She returns to her cell and by the next day Alex joins her in the neighboring cell.</text:h>
+   <text:h text:style-name="P23" text:outline-level="1">Imprisonment Scene</text:h>
+   <text:p text:style-name="P24"><text:tab/><text:span text:style-name="T61">Once again I appear in the summoning chamber. This time the reception is less welcoming. In moments I am frog marched out of the room and literally thrown in a cell. “</text:span><text:span text:style-name="T62">Get up!” orders Tarrick from the other side of the bars. Instead I roll over and prop myself up on my one arm and give him a bored stare from the dusty floor. “Do you think this is a game? My patience isn’t infinite, girl!” he spits. It’s a good thing his patience isn’t infinite or it would take forever to goad him into a mistake. “Now, get up!” he shouts and this time a force yanks me up to hang limp in the air.</text:span></text:p>
+   <text:p text:style-name="P24"><text:tab/>“<text:span text:style-name="T62">What’s even the point of this? You’ve summoned me again. Did you even get any benefit the first time?” I ask only to sit back down when the force fades.</text:span></text:p>
+   <text:p text:style-name="P24"><text:tab/>“<text:span text:style-name="T63">This attitude will get you nowhere.” Tarrick glares and leans in closer, “You will be paying back your debts, you will know your place, and you will serve the Empire.” </text:span><text:span text:style-name="T64">A strand of fires spills from his hand as he says, “I thought the arm would be enough of a lesson but I guess I was wrong.”</text:span></text:p>
+   <text:p text:style-name="P24"><text:tab/>“<text:span text:style-name="T66">Debt slavery?” I say and brace as the whip of white hot flame sails through the prison bars. To both our surprise there is no effect when the tip strikes my face. Kitsune are immune to mundane fire as a side effect of our affinity with foxfire but that shouldn’t apply to magical fire from a stronger mage. </text:span><text:span text:style-name="T67">It is by far the hottest fire I have ever felt and that heat had no problem blasting through my defenses but its easy to let heat alone pass through me. I didn’t even know it was humanly possible to focus so precisely on a single aspect of fire without any spillover to others. Then it clicks, “It’s the System. It gives you tons of power but ends up stunting everything else because it’s so overbearing.”</text:span></text:p>
+   <text:p text:style-name="P24"><text:tab/>“<text:span text:style-name="T69">Quit your babbling!” Tarrick demands and waves his hand. </text:span><text:span text:style-name="T70">A vertical cut opens up in the middle of my face. It stings </text:span><text:span text:style-name="T71">but I cancel the pain and bleeding. No reason to let my own senses work for him. “Tell me how you resisted my flame whip! Now!”</text:span></text:p>
+   <text:p text:style-name="P24"><text:tab/>“<text:span text:style-name="T71">You’re a mage and you’re surprised that someone can resist fire?”</text:span></text:p>
+   <text:p text:style-name="P24"><text:tab/><text:span text:style-name="T72">Another wave and another cut. “</text:span><text:span text:style-name="T73">That cell suppresses skills</text:span><text:span text:style-name="T72">. </text:span><text:span text:style-name="T73">Now, tell me! </text:span><text:span text:style-name="T72">What did you do?”</text:span></text:p>
+   <text:p text:style-name="P24"><text:tab/>“<text:span text:style-name="T73">Why would I answer that?” I stare at the man as a third deeper cut opens on my arm. “You’re just going to cut me to ribbons until I bleed out or something? Is that it?” </text:span><text:span text:style-name="T75">It turns out that is it and the conservation goes nowhere except for a fe</text:span><text:span text:style-name="T76">w</text:span><text:span text:style-name="T75"> questions about what I was doing in the dungeon. In the end I am fully lacerated and Tarrick </text:span><text:span text:style-name="T76">leaves with</text:span><text:span text:style-name="T75"> nothing to show for it.</text:span></text:p>
+   <text:p text:style-name="P24"><text:tab/><text:span text:style-name="T76">Now alone it’s time for experiments. This cell is supposed to have some kind of suppression so I toss out some foxfire to see how it fares. My expectation was that it would be ripped apart faster but instead its fine. After staring for a few minutes with no change I decide to risk a peek and pop out in my true body. Yeah, I can work with this.</text:span></text:p>
+   <text:p text:style-name="P25"><text:tab/>The door to the dungeons opens so I have to hop back into my body before anyone rounds the corner. “Oh my god, what happened to you!?” Alex shouts when she sees me as Merin and Greg follow.</text:p>
+   <text:p text:style-name="P25"><text:tab/>“<text:span text:style-name="T77">Eh, she’s got what she deserved.” Greg says to Alex’s horror.</text:span></text:p>
+   <text:p text:style-name="P26"><text:soft-page-break/><text:tab/>“<text:span text:style-name="T78">Nobody deserves this!” Alex declares and the two devolve into an argument over the morality of harsh punishments. Merin looks unhappy with them but her glare is directed at Alex. </text:span><text:span text:style-name="T79">Something tells me these three aren’t here for my benefit.</text:span></text:p>
+   <text:p text:style-name="P27"><text:tab/>Getting to my feet I walk over to the bars to join my guests. As soon as my hand enters the gap arcs of electricity shoot out of the metal. It doesn’t hurt and got everyone attention so it’s a postemptive plan. “Alex, I appreciate the sentiment, but I don’t think the Empire will. You might want to cool it before they put you in here with me.” I warn Alex. Greg could probably use one too. “Greg, you can shove it up your ass.”</text:p>
+   <text:p text:style-name="P25"><text:tab/>“<text:span text:style-name="T80">Don’t worry Kim, we’ll get you out of there, but you’ve got to be more cooperative.” Alex soothes.</text:span></text:p>
+   <text:p text:style-name="P25"><text:tab/><text:span text:style-name="T81">I rub the bridge of my nose, “No, Alex. </text:span><text:span text:style-name="T82">There is no cooperation. I’m good here.”</text:span></text:p>
+   <text:p text:style-name="P25"><text:tab/>“<text:span text:style-name="T82">But why would you want to stay here!? Why can’t you just go along with things before you get yourself killed?”</text:span></text:p>
+   <text:p text:style-name="P25"><text:tab/>“<text:span text:style-name="T82">The Empire has kidnapped, imprisoned, and tortured me. Why are you surprised I decided to be their villain? Honestly, they probably should just kill me now. I’ve had time to make peace with death. It’s not a concern.” </text:span><text:span text:style-name="T83">Mostly because this body is disposable. It would really suck if they actually killed me.</text:span></text:p>
+   <text:p text:style-name="P25"><text:tab/>“<text:span text:style-name="T85">So you really are just an unrepentant criminal.” Merin snipes, “No, you will only be allowed to die once we are done with you. Now stand still so I can heal you.” That’s suspicious.</text:span></text:p>
+   <text:p text:style-name="P25"><text:tab/><text:span text:style-name="T85">“What an oddly kind gift, but it’s not necessary.”</text:span></text:p>
+   <text:p text:style-name="P25"><text:tab/>“<text:span text:style-name="T85">It’s not optional or a gift.” Merin says and her hands start glowing. That’s the game, punish slaves and charge them for the privilege.</text:span></text:p>
+   <text:p text:style-name="P25"><text:tab/>“<text:span text:style-name="T85">Then I don’t accept it.” I say and we stare at each other as time passes. Using shapeshifting to prevent bleeding has the side effect of making the injuries permanent. They’re just a part of me now and no amount of healing will change that as Merin is finding out.</text:span></text:p>
+   <text:p text:style-name="P25"><text:tab/>“<text:span text:style-name="T85">What did you do?”</text:span></text:p>
+   <text:p text:style-name="P25"><text:tab/>“<text:span text:style-name="T86">What do you think I meant by ‘I don’t accept?’</text:span><text:span text:style-name="T85">”</text:span></text:p>
+   <text:p text:style-name="P25"><text:tab/>“<text:span text:style-name="T86">That’s not how it works!”</text:span></text:p>
+   <text:p text:style-name="P25"><text:tab/><text:span text:style-name="T87">I just shrug. </text:span><text:span text:style-name="T88">The silence doesn’t last long as Greg scoffs, “Quit pretending to be tough. </text:span><text:span text:style-name="T89">We already know about your friends in the forest. There’s no one coming to save you, so you might as well make things easier on yourself.”</text:span></text:p>
+   <text:p text:style-name="P25"><text:tab/>“<text:span text:style-name="T89">I don’t know what you’re talking about.” I say with a guarded expression. Really, I’m quite happy that they are off the mark but </text:span><text:span text:style-name="T90">far be it for me to ruin the illusion they put themselves in</text:span><text:span text:style-name="T89">.</text:span></text:p>
+   <text:p text:style-name="P25"><text:tab/>“<text:span text:style-name="T90">Hah, as if anyone would believe someone as weak as you could get rid of Randel! It’s only a matter of time before they find your friends.”</text:span></text:p>
+   <text:p text:style-name="P25"><text:soft-page-break/><text:tab/>“<text:span text:style-name="T90">That sounds pretty expensive for a wild goose chase.” And it’s a lovely distraction.</text:span></text:p>
+   <text:p text:style-name="P25"><text:tab/><text:span text:style-name="T90">Greg rolls his eyes, “Sure, whatever. Just let Merin heal you already so we can get out of here. Well, not you of course.” </text:span></text:p>
+   <text:p text:style-name="P25"><text:tab/>“<text:span text:style-name="T91">Nah, I think I’ll keep them.” I say as look over the various wounds. Most of them are on my arms and legs. Now that I think about it the damage is pretty superficial and not very effective for torture. I guess I’m supposed to be an example. “Maybe I can turn them into a new look.” I say and begin posing. Illusory blood wells in the cuts to add some color in a shade of red far too cheery. A quick spin and some crimson sparkles complete my demented dancer debut.</text:span></text:p>
+   <text:p text:style-name="P25"><text:tab/><text:span text:style-name="T91">A trio of horrified stares meet my eyes and the conversation doesn’t go anywhere useful after that. Merin tries a few more times to heal me but eventually they all leave. The only other guest I get is dinner slop delivery. Foxfire made it warm slop instead cold and clamy slop but I’m adding food to my objectives. Technically I can live just fine off mana but why would I do that when there are officer meals to steals.</text:span></text:p>
+   <text:p text:style-name="P25"><text:tab/></text:p>
+   <text:p text:style-name="P25"><text:tab/></text:p>
    <text:h text:style-name="P18" text:outline-level="1">Rescue Aftermath Scene</text:h>
    <text:p text:style-name="P19"><text:tab/>“<text:span text:style-name="T32">Alright, this is as good a place to stop as any.” I say. Moving on three legs is not fun. </text:span><text:span text:style-name="T33">Noah is still on my back so I lay down and let him off. Instead of standing he plops on the ground and leans against me staring off into space. </text:span><text:span text:style-name="T35">Right a lot has happened and not everyone has 600 years of experience to lean on. There’s no rush either.</text:span></text:p>
    <text:p text:style-name="P19"><text:tab/>“<text:span text:style-name="T37">Did I make the right choice?” Noah asks.</text:span></text:p>
